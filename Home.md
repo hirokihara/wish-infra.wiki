@@ -12,7 +12,8 @@ Welcome to the wish-infra wiki!
 pp select 1
 ip pp address 121.101.74.63
     ```
-6. 
+6. LAN3にMacminiを接続しos x serverのwebサーバーを起動、外部から固定IP指定で接続しようとしたが、上手くいかない
+7. 次回は[ここの確認事項](http://jp.yamaha.com/products/network/solution/trouble_shooting/ts_router/server_release/)を参考に確認する
 
 
 # 2016-9-10
