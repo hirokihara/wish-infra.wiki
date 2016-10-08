@@ -3,6 +3,17 @@ Welcome to the wish-infra wiki!
 # 2016-10-8
 
 1. 公式の設定を取得する
+2. うまくいかない
+3. 初期化
+4. ISPに接続する設定のみ行う
+5. 固定IPの設定のみおこなう
+   - 固定IPアドレス用のユーザIDとパスワードをISPとして設定し、次の設定を行う[so-net](https://www.so-net.ne.jp/staticip/settei/index.html)
+    ``` 
+pp select 1
+ip pp address 121.101.74.63
+    ```
+6. 
+
 
 # 2016-9-10
 
