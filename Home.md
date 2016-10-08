@@ -21,3 +21,4 @@ Welcome to the wish-infra wiki!
 2. microSD、USB、DOWNLOADの３つのボタンを押したまま電源を入れる
 3. しばらく待つと初期化されて起動される
 
+初期IPアドレス：192.168.100.1
