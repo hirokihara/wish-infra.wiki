@@ -8,7 +8,7 @@ Welcome to the wish-infra wiki!
 
 1. ルーターに設定を行った
 2. 設定がよくわからないことになったので、リセット
-3. 公式から設定をダウンロードした
+3. 公式から設定をダウンロードした[rtx1210 DMZ](http://jp.yamaha.com/products/network/solution/internet/server/)
 4. ルーターに公式の設定を送るのにUSBが必要だったが、ない
 5. 次回に持ち越し
 
