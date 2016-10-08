@@ -22,3 +22,6 @@ Welcome to the wish-infra wiki!
 3. しばらく待つと初期化されて起動される
 
 初期IPアドレス：192.168.100.1
+
+# so-net固定IP設定
+https://www.so-net.ne.jp/staticip/settei/index.html
